@@ -1,0 +1,3 @@
+# Prefixes dropped before detect-profile.sh chooses a language.
+# Each live prefix needs a "# reason" (scripts/ci/integrity.sh).
+scripts/ci/ # wave-3 CI harness; not a product language, profile stays docs

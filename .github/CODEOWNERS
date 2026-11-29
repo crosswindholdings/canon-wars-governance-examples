@@ -1,0 +1,8 @@
+# Gate paths only (factory convention, elite-project-setup R7). Owner: @smonett.
+# Informational until agents have their own GitHub identity; Code Owner review is not required yet.
+# A catch-all `*` is deliberately absent: it would gate every PR once Code Owner review is on.
+/.github/                @smonett
+/AGENTS.md               @smonett
+/scripts/ci/             @smonett
+/ci-profile.txt          @smonett
+/ci-profile-exclude.txt  @smonett
