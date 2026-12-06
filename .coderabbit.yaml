@@ -1,0 +1,10 @@
+# CodeRabbit: automatic review pause is off (0 = never pause).
+# Key: reviews.auto_review.auto_pause_after_reviewed_commits (default 5).
+# Docs: https://docs.coderabbit.ai/reference/configuration
+# Why inheritance: a repo file replaces web/organization settings unless inheritance is on,
+# so this keeps every other setting exactly as it is today.
+# Owner: Linus (GitHub Ops). Decision: Scott 2026-12-06, CodeRabbit must never be paused.
+inheritance: true
+reviews:
+  auto_review:
+    auto_pause_after_reviewed_commits: 0
